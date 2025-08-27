@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap');
+
+/* Estilos generales */
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h2 {
+  margin: 0;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+}
+
+header nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+header nav a.active {
+  border-bottom: 2px solid green;
+}
+
+header nav a.btn {
+  background: green;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+header nav a.btn:hover {
+  background: darkgreen;
+}
+
+/* Layout home */
+.home-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  height: calc(100vh - 80px); /* altura menos header */
+}
+
+/* Sección izquierda */
+.home-left {
+  position: relative;
+}
+
+.home-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-left .overlay {
+  position: absolute;
+  bottom: 190px;
+  left: 270px;
+  background: rgba(0,0,0,0.6);
+  padding: 20px 30px;
+  border-radius: 10px;
+  color: white;
+}
+
+/* Sección derecha */
+.home-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  background: linear-gradient(to bottom, #56ccf2, #2f80ed);
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  background: white;
+  color: black;
+  font-weight: bold;
+  padding: 15px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 18px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-right: 15px;
+  object-fit: cover;
+}
+
+.card:hover {
+  background: #f0f0f0;
+}
+
+/* Footer */
+footer {
+  background: #2f80ed;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+/* Páginas internas (lugares, restaurantes, historia, gobierno) */
+.page-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  height: calc(100vh - 80px);
+}
+
+.page-left {
+  position: relative;
+}
+
+.page-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-left .overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.6);
+  padding: 15px 25px;
+  border-radius: 8px;
+  color: white;
+}
+
+.page-right {
+  background: white;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+main {
+  flex: 1;
+}
+
+/* Nueva regla para el título en el header */
+.header-title {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin: 0;
+  color: #222;
+}
